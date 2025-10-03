@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solutions by Industry - InventoryPro</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Industry-specific inventory management solutions for retail, manufacturing, e-commerce, healthcare, and food service sectors." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Finventoryp9235back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Header Navigation -->
+    <header class="bg-surface border-b border-border sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <span class="text-xl font-bold text-text-primary">InventoryPro</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="solutions_by_industry.html" class="text-primary font-medium">Solutions</a>
+                        <a href="interactive_product_demo.html" class="text-text-secondary hover:text-primary transition-smooth">Product Demo</a>
+                        <a href="pricing_and_roi_calculator.html" class="text-text-secondary hover:text-primary transition-smooth">Pricing</a>
+                        <a href="customer_success_hub.html" class="text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                        <a href="resource_center.html" class="text-text-secondary hover:text-primary transition-smooth">Resources</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="interactive_product_demo.html" class="text-primary hover:text-primary-700 font-medium transition-smooth">Free Trial</a>
+                    <a href="interactive_product_demo.html" class="btn-primary">Get Demo</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary transition-smooth" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-surface border-t border-border">
+                    <a href="solutions_by_industry.html" class="block px-3 py-2 text-primary font-medium">Solutions</a>
+                    <a href="interactive_product_demo.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Product Demo</a>
+                    <a href="pricing_and_roi_calculator.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Pricing</a>
+                    <a href="customer_success_hub.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                    <a href="resource_center.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Resources</a>
+                    <div class="px-3 py-2 space-y-2">
+                        <a href="interactive_product_demo.html" class="block w-full text-center py-2 text-primary border border-primary rounded-lg hover:bg-primary-50 transition-smooth">Free Trial</a>
+                        <a href="interactive_product_demo.html" class="block w-full text-center btn-primary">Get Demo</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+            <div class="text-center">
+                <h1 class="text-4xl lg:text-6xl font-bold text-text-primary mb-6 text-balance">
+                    Industry-Specific 
+                    <span class="text-primary">Solutions</span> That 
+                    <span class="text-accent">Scale</span>
+                </h1>
+                
+                <p class="text-xl text-text-secondary mb-8 text-balance max-w-3xl mx-auto">
+                    From retail to healthcare, manufacturing to food service - discover how InventoryPro transforms inventory challenges into competitive advantages across every industry.
+                </p>
+
+                <!-- Industry Quick Navigation -->
+                <div class="flex flex-wrap justify-center gap-4 mb-12">
+                    <button onclick="scrollToIndustry('retail')" class="px-6 py-3 bg-surface border border-border rounded-lg hover:border-primary hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5 inline mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                        Retail
+                    </button>
+                    <button onclick="scrollToIndustry('manufacturing')" class="px-6 py-3 bg-surface border border-border rounded-lg hover:border-primary hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5 inline mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                        Manufacturing
+                    </button>
+                    <button onclick="scrollToIndustry('ecommerce')" class="px-6 py-3 bg-surface border border-border rounded-lg hover:border-primary hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5 inline mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                        E-commerce
+                    </button>
+                    <button onclick="scrollToIndustry('healthcare')" class="px-6 py-3 bg-surface border border-border rounded-lg hover:border-primary hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5 inline mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                        Healthcare
+                    </button>
+                    <button onclick="scrollToIndustry('foodservice')" class="px-6 py-3 bg-surface border border-border rounded-lg hover:border-primary hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5 inline mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                        Food Service
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Retail Industry Section -->
+    <section id="retail" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content -->
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
+                            <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">Retail Excellence</h2>
+                    </div>
+                    
+                    <p class="text-xl text-text-secondary mb-8">
+                        Transform your retail operations with intelligent inventory management that prevents stockouts, reduces overstock, and maximizes profitability across all channels.
+                    </p>
+
+                    <!-- Key Features -->
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Multi-Channel Synchronization</h3>
+                                <p class="text-text-secondary">Real-time inventory sync across online stores, physical locations, and marketplaces.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Seasonal Demand Forecasting</h3>
+                                <p class="text-text-secondary">AI-powered predictions for seasonal trends and promotional impacts.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">POS Integration</h3>
+                                <p class="text-text-secondary">Seamless connection with major POS systems for instant inventory updates.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ROI Stats -->
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-primary mb-1">43%</div>
+                            <div class="text-sm text-text-secondary">Reduction in Stockouts</div>
+                        </div>
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-accent mb-1">$180K</div>
+                            <div class="text-sm text-text-secondary">Average Annual Savings</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="customer_success_hub.html" class="btn-primary">View Retail Case Studies</a>
+                        <a href="interactive_product_demo.html" class="px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth text-center">Try Demo</a>
+                    </div>
+                </div>
+
+                <!-- Image -->
+                <div class="relative">
+                    <img src="https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Retail Inventory Management" class="w-full h-80 object-cover rounded-2xl shadow-elevated" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    
+                    <!-- Integration Badges -->
+                    <div class="absolute bottom-4 left-4 flex space-x-2">
+                        <div class="bg-surface px-3 py-2 rounded-lg shadow-elevated text-sm font-medium">Shopify</div>
+                        <div class="bg-surface px-3 py-2 rounded-lg shadow-elevated text-sm font-medium">Square</div>
+                        <div class="bg-surface px-3 py-2 rounded-lg shadow-elevated text-sm font-medium">WooCommerce</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing Industry Section -->
+    <section id="manufacturing" class="py-20 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Image -->
+                <div class="relative order-2 lg:order-1">
+                    <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Manufacturing Operations" class="w-full h-80 object-cover rounded-2xl shadow-elevated" loading="lazy" onerror="this.src='https://images.pexels.com/photos/236705/pexels-photo-236705.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                    
+                    <!-- Compliance Badges -->
+                    <div class="absolute top-4 right-4 bg-surface px-3 py-2 rounded-lg shadow-elevated">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm font-medium">ISO 9001 Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="order-1 lg:order-2">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mr-4">
+                            <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">Manufacturing Precision</h2>
+                    </div>
+                    
+                    <p class="text-xl text-text-secondary mb-8">
+                        Optimize your production line with advanced materials planning, work-in-progress tracking, and supplier management that ensures zero production delays.
+                    </p>
+
+                    <!-- Key Features -->
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Bill of Materials (BOM) Management</h3>
+                                <p class="text-text-secondary">Complex multi-level BOM tracking with component availability forecasting.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Production Planning Integration</h3>
+                                <p class="text-text-secondary">Seamless connection with MRP and ERP systems for unified operations.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Quality Control Tracking</h3>
+                                <p class="text-text-secondary">Lot tracking and quality assurance with full traceability.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ROI Stats -->
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-accent mb-1">67%</div>
+                            <div class="text-sm text-text-secondary">Faster Production Cycles</div>
+                        </div>
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-primary mb-1">$340K</div>
+                            <div class="text-sm text-text-secondary">Annual Cost Savings</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="customer_success_hub.html" class="btn-primary">Manufacturing Success Stories</a>
+                        <a href="pricing_and_roi_calculator.html" class="px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth text-center">Calculate ROI</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-commerce Industry Section -->
+    <section id="ecommerce" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content -->
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center mr-4">
+                            <svg class="w-6 h-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">E-commerce Optimization</h2>
+                    </div>
+                    
+                    <p class="text-xl text-text-secondary mb-8">
+                        Scale your online business with intelligent inventory management that handles rapid growth, seasonal spikes, and multi-marketplace complexity.
+                    </p>
+
+                    <!-- Key Features -->
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Marketplace Synchronization</h3>
+                                <p class="text-text-secondary">Real-time inventory sync across Amazon, eBay, Etsy, and 50+ marketplaces.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Dropshipping Management</h3>
+                                <p class="text-text-secondary">Automated supplier coordination and order routing for dropship products.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Fulfillment Center Integration</h3>
+                                <p class="text-text-secondary">Connect with 3PL providers and fulfillment centers for automated shipping.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Integration Ecosystem -->
+                    <div class="mb-8">
+                        <h3 class="font-semibold text-text-primary mb-4">Popular Integrations</h3>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="card text-center py-3">
+                                <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Shopify" class="h-8 w-auto mx-auto mb-2" loading="lazy" onerror="this.src='https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div class="text-sm font-medium">Shopify</div>
+                            </div>
+                            <div class="card text-center py-3">
+                                <img src="https://images.pixabay.com/photo/2017/06/22/20/22/amazon-2432499_1280.jpg" alt="Amazon" class="h-8 w-auto mx-auto mb-2" loading="lazy" onerror="this.src='https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div class="text-sm font-medium">Amazon</div>
+                            </div>
+                            <div class="card text-center py-3">
+                                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="WooCommerce" class="h-8 w-auto mx-auto mb-2" loading="lazy" onerror="this.src='https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div class="text-sm font-medium">WooCommerce</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="interactive_product_demo.html" class="btn-primary">Try E-commerce Demo</a>
+                        <a href="resource_center.html" class="px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth text-center">Integration Guide</a>
+                    </div>
+                </div>
+
+                <!-- Image -->
+                <div class="relative">
+                    <img src="https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="E-commerce Operations" class="w-full h-80 object-cover rounded-2xl shadow-elevated" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    
+                    <!-- Growth Indicator -->
+                    <div class="absolute top-4 left-4 bg-accent text-white px-3 py-2 rounded-lg shadow-elevated">
+                        <div class="text-sm font-semibold">↗ 156% Growth</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Healthcare Industry Section -->
+    <section id="healthcare" class="py-20 bg-accent-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Image -->
+                <div class="relative order-2 lg:order-1">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Healthcare Inventory" class="w-full h-80 object-cover rounded-2xl shadow-elevated" loading="lazy" onerror="this.src='https://images.pexels.com/photos/236380/pexels-photo-236380.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                    
+                    <!-- Compliance Badges -->
+                    <div class="absolute bottom-4 left-4 flex space-x-2">
+                        <div class="bg-surface px-3 py-2 rounded-lg shadow-elevated text-sm font-medium">HIPAA</div>
+                        <div class="bg-surface px-3 py-2 rounded-lg shadow-elevated text-sm font-medium">FDA</div>
+                        <div class="bg-surface px-3 py-2 rounded-lg shadow-elevated text-sm font-medium">GMP</div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="order-1 lg:order-2">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mr-4">
+                            <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">Healthcare Compliance</h2>
+                    </div>
+                    
+                    <p class="text-xl text-text-secondary mb-8">
+                        Ensure patient safety and regulatory compliance with specialized inventory management for medical supplies, pharmaceuticals, and equipment.
+                    </p>
+
+                    <!-- Compliance Features -->
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Expiration Date Management</h3>
+                                <p class="text-text-secondary">Automated alerts and FIFO rotation for pharmaceuticals and medical supplies.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Lot Tracking & Recalls</h3>
+                                <p class="text-text-secondary">Complete traceability with instant recall capabilities and audit trails.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Regulatory Reporting</h3>
+                                <p class="text-text-secondary">Automated compliance reports for FDA, DEA, and other regulatory bodies.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Compliance Stats -->
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-accent mb-1">100%</div>
+                            <div class="text-sm text-text-secondary">Audit Compliance</div>
+                        </div>
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-primary mb-1">89%</div>
+                            <div class="text-sm text-text-secondary">Waste Reduction</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="customer_success_hub.html" class="btn-primary">Healthcare Case Studies</a>
+                        <a href="resource_center.html" class="px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth text-center">Compliance Guide</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Service Industry Section -->
+    <section id="foodservice" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content -->
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-warning-100 rounded-lg flex items-center justify-center mr-4">
+                            <svg class="w-6 h-6 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">Food Service Excellence</h2>
+                    </div>
+                    
+                    <p class="text-xl text-text-secondary mb-8">
+                        Minimize food waste, ensure freshness, and maintain food safety standards with specialized inventory management for restaurants and food service operations.
+                    </p>
+
+                    <!-- Key Features -->
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-warning-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Perishable Inventory Management</h3>
+                                <p class="text-text-secondary">Smart rotation systems and expiration tracking to minimize food waste.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-warning-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">Recipe Cost Analysis</h3>
+                                <p class="text-text-secondary">Track ingredient costs and optimize menu pricing for maximum profitability.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-warning-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-text-primary mb-1">HACCP Compliance</h3>
+                                <p class="text-text-secondary">Temperature monitoring and food safety documentation for health inspections.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ROI Stats -->
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-warning mb-1">34%</div>
+                            <div class="text-sm text-text-secondary">Food Waste Reduction</div>
+                        </div>
+                        <div class="card text-center">
+                            <div class="text-2xl font-bold text-accent mb-1">$45K</div>
+                            <div class="text-sm text-text-secondary">Annual Savings</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="customer_success_hub.html" class="btn-primary">Restaurant Success Stories</a>
+                        <a href="interactive_product_demo.html" class="px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth text-center">Try Demo</a>
+                    </div>
+                </div>
+
+                <!-- Image -->
+                <div class="relative">
+                    <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Restaurant Kitchen Operations" class="w-full h-80 object-cover rounded-2xl shadow-elevated" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    
+                    <!-- Temperature Alert -->
+                    <div class="absolute top-4 right-4 bg-accent text-white px-3 py-2 rounded-lg shadow-elevated">
+                        <div class="text-sm font-semibold">🌡️ 38°F</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Comparison Section -->
+    <section class="py-20 bg-secondary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary mb-4">
+                    Industry Benchmarking
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    See how InventoryPro delivers measurable results across different industries with real performance metrics.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Retail -->
+                <div class="card text-center">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-2">Retail</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Stockout Reduction</span>
+                            <span class="font-semibold text-primary">43%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Inventory Turnover</span>
+                            <span class="font-semibold text-accent">+67%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Cost Savings</span>
+                            <span class="font-semibold text-primary">$180K</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manufacturing -->
+                <div class="card text-center">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-2">Manufacturing</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Production Speed</span>
+                            <span class="font-semibold text-accent">+67%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Material Waste</span>
+                            <span class="font-semibold text-primary">-52%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Cost Savings</span>
+                            <span class="font-semibold text-accent">$340K</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-commerce -->
+                <div class="card text-center">
+                    <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-2">E-commerce</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Order Accuracy</span>
+                            <span class="font-semibold text-accent">99.7%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Fulfillment Speed</span>
+                            <span class="font-semibold text-primary">+89%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Revenue Growth</span>
+                            <span class="font-semibold text-accent">+156%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Healthcare -->
+                <div class="card text-center">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-2">Healthcare</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Compliance Rate</span>
+                            <span class="font-semibold text-accent">100%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Waste Reduction</span>
+                            <span class="font-semibold text-primary">-89%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Audit Readiness</span>
+                            <span class="font-semibold text-accent">24/7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Service -->
+                <div class="card text-center">
+                    <div class="w-12 h-12 bg-warning-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-2">Food Service</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Food Waste</span>
+                            <span class="font-semibold text-primary">-34%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Cost Control</span>
+                            <span class="font-semibold text-accent">+28%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Profit Margin</span>
+                            <span class="font-semibold text-warning">+15%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-primary-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-4xl font-bold text-white mb-6">
+                Ready to Transform Your Industry Operations?
+            </h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                Join industry leaders who have already revolutionized their inventory management with InventoryPro's specialized solutions.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="interactive_product_demo.html" class="px-8 py-4 bg-white text-primary font-semibold rounded-lg hover:bg-primary-50 transition-smooth">
+                    Start Industry-Specific Demo
+                </a>
+                <a href="customer_success_hub.html" class="px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-primary transition-smooth">
+                    View Success Stories
+                </a>
+            </div>
+
+            <div class="mt-8 text-primary-100 text-sm">
+                Industry-specific setup • Compliance ready • Expert support included
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                        <span class="ml-3 text-xl font-bold">InventoryPro</span>
+                    </div>
+                    <p class="text-secondary-300 mb-4">
+                        Transform inventory chaos into competitive advantage with intelligent product management.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Product</h3>
+                    <ul class="space-y-2">
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Features</a></li>
+                        <li><a href="pricing_and_roi_calculator.html" class="text-secondary-300 hover:text-white transition-smooth">Pricing</a></li>
+                        <li><a href="solutions_by_industry.html" class="text-secondary-300 hover:text-white transition-smooth">Solutions</a></li>
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Integrations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Documentation</a></li>
+                        <li><a href="customer_success_hub.html" class="text-secondary-300 hover:text-white transition-smooth">Case Studies</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Blog</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Webinars</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">About</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Contact</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-secondary-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-secondary-400 text-sm">
+                    © 2025 InventoryPro. All Rights Reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        function scrollToIndustry(industry) {
+            const element = document.getElementById(industry);
+            if (element) {
+                element.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuButton = event.target.closest('button');
+            
+            if (!menuButton && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Add smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.card, .btn-primary').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Industry quick navigation highlighting
+        window.addEventListener('scroll', function() {
+            const sections = ['retail', 'manufacturing', 'ecommerce', 'healthcare', 'foodservice'];
+            const scrollPosition = window.scrollY + 100;
+
+            sections.forEach(section => {
+                const element = document.getElementById(section);
+                if (element) {
+                    const offsetTop = element.offsetTop;
+                    const offsetHeight = element.offsetHeight;
+                    
+                    if (scrollPosition >= offsetTop && scrollPosition < offsetTop + offsetHeight) {
+                        // Add active state styling if needed
+                        console.log(`Currently viewing: ${section}`);
+                    }
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

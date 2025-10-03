@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing & ROI Calculator - InventoryPro</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Calculate your ROI and explore transparent pricing for InventoryPro's enterprise inventory management platform. Get clear financial justification and cost savings projections." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Finventoryp9235back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Header Navigation -->
+    <header class="bg-surface border-b border-border sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <span class="text-xl font-bold text-text-primary">InventoryPro</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="solutions_by_industry.html" class="text-text-secondary hover:text-primary transition-smooth">Solutions</a>
+                        <a href="interactive_product_demo.html" class="text-text-secondary hover:text-primary transition-smooth">Product Demo</a>
+                        <a href="pricing_and_roi_calculator.html" class="text-primary font-medium">Pricing</a>
+                        <a href="customer_success_hub.html" class="text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                        <a href="resource_center.html" class="text-text-secondary hover:text-primary transition-smooth">Resources</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="interactive_product_demo.html" class="text-primary hover:text-primary-700 font-medium transition-smooth">Free Trial</a>
+                    <a href="interactive_product_demo.html" class="btn-primary">Get Demo</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary transition-smooth" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-surface border-t border-border">
+                    <a href="solutions_by_industry.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Solutions</a>
+                    <a href="interactive_product_demo.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Product Demo</a>
+                    <a href="pricing_and_roi_calculator.html" class="block px-3 py-2 text-primary font-medium">Pricing</a>
+                    <a href="customer_success_hub.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                    <a href="resource_center.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Resources</a>
+                    <div class="px-3 py-2 space-y-2">
+                        <a href="interactive_product_demo.html" class="block w-full text-center py-2 text-primary border border-primary rounded-lg hover:bg-primary-50 transition-smooth">Free Trial</a>
+                        <a href="interactive_product_demo.html" class="block w-full text-center btn-primary">Get Demo</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <!-- Trust Badges -->
+                <div class="flex flex-wrap justify-center items-center gap-4 mb-6">
+                    <div class="flex items-center space-x-2 bg-surface px-3 py-1 rounded-full shadow-subtle">
+                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-medium text-text-primary">SOC 2 Certified</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-surface px-3 py-1 rounded-full shadow-subtle">
+                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-medium text-text-primary">GDPR Compliant</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-surface px-3 py-1 rounded-full shadow-subtle">
+                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-medium text-text-primary">SSL Secured</span>
+                    </div>
+                </div>
+
+                <h1 class="text-4xl lg:text-6xl font-bold text-text-primary mb-6 text-balance">
+                    Transparent Pricing,
+                    <span class="text-primary">Measurable ROI</span>
+                </h1>
+                
+                <p class="text-xl text-text-secondary mb-8 text-balance max-w-3xl mx-auto">
+                    Calculate your potential savings and see exactly how InventoryPro pays for itself. No hidden fees, no surprises—just clear value for your investment.
+                </p>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-3 gap-6 max-w-2xl mx-auto mb-8">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">$2.1M</div>
+                        <div class="text-sm text-text-secondary">Avg. Annual Savings</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-accent">6 Months</div>
+                        <div class="text-sm text-text-secondary">Avg. Payback Period</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">340%</div>
+                        <div class="text-sm text-text-secondary">Avg. ROI in Year 1</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI Calculator Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary mb-4">
+                    Calculate Your ROI
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Get a personalized estimate of your potential savings and return on investment with InventoryPro.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Calculator Form -->
+                <div class="card-elevated">
+                    <h3 class="text-2xl font-semibold text-text-primary mb-6">Your Business Details</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Company Size -->
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Number of Employees</label>
+                            <select id="employees" class="input-field" onchange="calculateROI()">
+                                <option value="50">10-50 employees</option>
+                                <option value="150" selected>51-150 employees</option>
+                                <option value="300">151-300 employees</option>
+                                <option value="500">301-500 employees</option>
+                                <option value="1000">500+ employees</option>
+                            </select>
+                        </div>
+
+                        <!-- Annual Revenue -->
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Annual Revenue</label>
+                            <div class="relative">
+                                <select id="currency" class="absolute left-3 top-3 bg-transparent border-none text-text-secondary text-sm" onchange="calculateROI()">
+                                    <option value="USD">$</option>
+                                    <option value="EUR">€</option>
+                                    <option value="GBP">£</option>
+                                    <option value="CAD">C$</option>
+                                </select>
+                                <input type="number" id="revenue" class="input-field pl-12" placeholder="5000000" value="5000000" oninput="calculateROI()" />
+                            </div>
+                        </div>
+
+                        <!-- Inventory Value -->
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Current Inventory Value</label>
+                            <div class="relative">
+                                <span id="currency-symbol" class="absolute left-3 top-3 text-text-secondary">$</span>
+                                <input type="number" id="inventory" class="input-field pl-8" placeholder="500000" value="500000" oninput="calculateROI()" />
+                            </div>
+                        </div>
+
+                        <!-- Current Challenges -->
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Current Challenges (Select all that apply)</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" id="stockouts" class="mr-2" onchange="calculateROI()" checked />
+                                    <span class="text-sm">Frequent stockouts</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" id="excess" class="mr-2" onchange="calculateROI()" checked />
+                                    <span class="text-sm">Excess inventory</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" id="manual" class="mr-2" onchange="calculateROI()" />
+                                    <span class="text-sm">Manual tracking processes</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" id="forecasting" class="mr-2" onchange="calculateROI()" />
+                                    <span class="text-sm">Poor demand forecasting</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Industry -->
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Industry</label>
+                            <select id="industry" class="input-field" onchange="calculateROI()">
+                                <option value="retail">Retail</option>
+                                <option value="manufacturing" selected>Manufacturing</option>
+                                <option value="ecommerce">E-commerce</option>
+                                <option value="healthcare">Healthcare</option>
+                                <option value="food">Food & Beverage</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Panel -->
+                <div class="space-y-6">
+                    <!-- ROI Summary Card -->
+                    <div class="card-elevated bg-gradient-to-br from-primary-50 to-accent-50">
+                        <div class="text-center">
+                            <h3 class="text-2xl font-semibold text-text-primary mb-4">Your Projected ROI</h3>
+                            <div class="text-4xl font-bold text-primary mb-2" id="roi-percentage">340%</div>
+                            <div class="text-text-secondary mb-6">Return on Investment (Year 1)</div>
+                            
+                            <div class="grid grid-cols-2 gap-4 text-center">
+                                <div class="bg-surface rounded-lg p-4">
+                                    <div class="text-2xl font-bold text-accent" id="annual-savings">$127,500</div>
+                                    <div class="text-sm text-text-secondary">Annual Savings</div>
+                                </div>
+                                <div class="bg-surface rounded-lg p-4">
+                                    <div class="text-2xl font-bold text-primary" id="payback-period">4.2</div>
+                                    <div class="text-sm text-text-secondary">Months to Payback</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Savings Breakdown -->
+                    <div class="card">
+                        <h4 class="text-lg font-semibold text-text-primary mb-4">Savings Breakdown</h4>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">Reduced carrying costs</span>
+                                <span class="font-semibold text-accent" id="carrying-costs">$45,000</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">Prevented stockouts</span>
+                                <span class="font-semibold text-accent" id="stockout-savings">$52,500</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">Labor efficiency gains</span>
+                                <span class="font-semibold text-accent" id="labor-savings">$30,000</span>
+                            </div>
+                            <div class="border-t border-border pt-2">
+                                <div class="flex justify-between items-center font-semibold">
+                                    <span class="text-text-primary">Total Annual Savings</span>
+                                    <span class="text-primary" id="total-savings">$127,500</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Implementation Costs -->
+                    <div class="card">
+                        <h4 class="text-lg font-semibold text-text-primary mb-4">Implementation Investment</h4>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">Software subscription (Annual)</span>
+                                <span class="font-semibold" id="software-cost">$36,000</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">Implementation & training</span>
+                                <span class="font-semibold" id="implementation-cost">$8,500</span>
+                            </div>
+                            <div class="border-t border-border pt-2">
+                                <div class="flex justify-between items-center font-semibold">
+                                    <span class="text-text-primary">Total Year 1 Investment</span>
+                                    <span class="text-text-primary" id="total-investment">$44,500</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <div class="text-center">
+                        <a href="interactive_product_demo.html" class="btn-primary w-full">Start Free Trial</a>
+                        <p class="text-sm text-text-secondary mt-2">No credit card required • 14-day free trial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Tiers Section -->
+    <section class="py-20 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary mb-4">
+                    Choose Your Plan
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Transparent pricing that scales with your business. No hidden fees, no surprises.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Starter Plan -->
+                <div class="card hover:shadow-elevated transition-smooth">
+                    <div class="text-center">
+                        <h3 class="text-xl font-semibold text-text-primary mb-2">Starter</h3>
+                        <p class="text-text-secondary mb-6">Perfect for small businesses getting started</p>
+                        
+                        <div class="mb-6">
+                            <div class="text-4xl font-bold text-text-primary">$99</div>
+                            <div class="text-text-secondary">per month</div>
+                        </div>
+
+                        <ul class="space-y-3 text-left mb-8">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Up to 1,000 SKUs
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                3 warehouse locations
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Basic reporting
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Email support
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Mobile app access
+                            </li>
+                        </ul>
+
+                        <a href="interactive_product_demo.html" class="w-full py-3 px-4 border border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth text-center block">
+                            Start Free Trial
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Professional Plan (Most Popular) -->
+                <div class="card hover:shadow-elevated transition-smooth relative border-2 border-primary">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-primary text-white px-4 py-1 rounded-full text-sm font-medium">Most Popular</span>
+                    </div>
+                    
+                    <div class="text-center">
+                        <h3 class="text-xl font-semibold text-text-primary mb-2">Professional</h3>
+                        <p class="text-text-secondary mb-6">Ideal for growing businesses</p>
+                        
+                        <div class="mb-6">
+                            <div class="text-4xl font-bold text-text-primary">$299</div>
+                            <div class="text-text-secondary">per month</div>
+                        </div>
+
+                        <ul class="space-y-3 text-left mb-8">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Up to 10,000 SKUs
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Unlimited warehouse locations
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Advanced analytics & forecasting
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Priority phone & chat support
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                API access & integrations
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Custom reporting
+                            </li>
+                        </ul>
+
+                        <a href="interactive_product_demo.html" class="btn-primary w-full">
+                            Start Free Trial
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="card hover:shadow-elevated transition-smooth">
+                    <div class="text-center">
+                        <h3 class="text-xl font-semibold text-text-primary mb-2">Enterprise</h3>
+                        <p class="text-text-secondary mb-6">For large-scale operations</p>
+                        
+                        <div class="mb-6">
+                            <div class="text-4xl font-bold text-text-primary">Custom</div>
+                            <div class="text-text-secondary">pricing</div>
+                        </div>
+
+                        <ul class="space-y-3 text-left mb-8">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Unlimited SKUs
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Multi-company management
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                White-label options
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Dedicated account manager
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                Custom integrations
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                SLA guarantees
+                            </li>
+                        </ul>
+
+                        <button onclick="openEnterpriseModal()" class="w-full py-3 px-4 border border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth">
+                            Contact Sales
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Pricing Info -->
+            <div class="mt-16 text-center">
+                <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <div class="flex items-center justify-center space-x-3">
+                        <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-text-secondary">14-day free trial</span>
+                    </div>
+                    <div class="flex items-center justify-center space-x-3">
+                        <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-text-secondary">No setup fees</span>
+                    </div>
+                    <div class="flex items-center justify-center space-x-3">
+                        <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-text-secondary">Cancel anytime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cost Comparison Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary mb-4">
+                    Compare Total Cost of Ownership
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    See how InventoryPro compares to building an in-house solution or using legacy systems.
+                </p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full">
+                    <thead>
+                        <tr class="border-b border-border">
+                            <th class="text-left py-4 px-6 font-semibold text-text-primary">Cost Factor</th>
+                            <th class="text-center py-4 px-6 font-semibold text-primary">InventoryPro</th>
+                            <th class="text-center py-4 px-6 font-semibold text-text-secondary">In-House Solution</th>
+                            <th class="text-center py-4 px-6 font-semibold text-text-secondary">Legacy Systems</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-border">
+                        <tr>
+                            <td class="py-4 px-6 text-text-secondary">Initial Setup</td>
+                            <td class="py-4 px-6 text-center text-accent font-semibold">$0</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$150K - $500K</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$50K - $200K</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-6 text-text-secondary">Annual Software Cost</td>
+                            <td class="py-4 px-6 text-center text-primary font-semibold">$3.6K - $36K</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$0</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$20K - $100K</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-6 text-text-secondary">Development Team</td>
+                            <td class="py-4 px-6 text-center text-accent font-semibold">$0</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$300K - $800K/year</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$100K - $300K/year</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-6 text-text-secondary">Infrastructure & Hosting</td>
+                            <td class="py-4 px-6 text-center text-accent font-semibold">Included</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$50K - $150K/year</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$30K - $100K/year</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-6 text-text-secondary">Security & Compliance</td>
+                            <td class="py-4 px-6 text-center text-accent font-semibold">Included</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$75K - $200K/year</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$50K - $150K/year</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-6 text-text-secondary">Updates & Maintenance</td>
+                            <td class="py-4 px-6 text-center text-accent font-semibold">Included</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$100K - $300K/year</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$75K - $200K/year</td>
+                        </tr>
+                        <tr class="bg-primary-50 font-semibold">
+                            <td class="py-4 px-6 text-text-primary">3-Year Total Cost</td>
+                            <td class="py-4 px-6 text-center text-primary">$10.8K - $108K</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$1.7M - $4.2M</td>
+                            <td class="py-4 px-6 text-center text-text-secondary">$875K - $2.25M</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-8 text-center">
+                <p class="text-text-secondary mb-4">
+                    <strong>Save 90%+ on total cost of ownership</strong> compared to building in-house
+                </p>
+                <a href="interactive_product_demo.html" class="btn-primary">Get Detailed Cost Analysis</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Security Section -->
+    <section class="py-20 bg-secondary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary mb-4">
+                    Enterprise-Grade Security & Compliance
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Your data security and regulatory compliance are our top priorities.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- SOC 2 -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">SOC 2 Type II</h3>
+                    <p class="text-text-secondary text-sm">Independently audited security controls and processes</p>
+                </div>
+
+                <!-- GDPR -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">GDPR Compliant</h3>
+                    <p class="text-text-secondary text-sm">Full compliance with European data protection regulations</p>
+                </div>
+
+                <!-- SSL -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 1L5 6v6l5 5 5-5V6l-5-5zM8.5 6L10 4.5 11.5 6 10 7.5 8.5 6z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">256-bit SSL</h3>
+                    <p class="text-text-secondary text-sm">Bank-level encryption for all data transmission</p>
+                </div>
+
+                <!-- Uptime -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-success" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">99.9% Uptime</h3>
+                    <p class="text-text-secondary text-sm">Guaranteed availability with SLA backing</p>
+                </div>
+            </div>
+
+            <!-- Additional Security Features -->
+            <div class="mt-16 grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-semibold text-text-primary mb-4">Data Protection</h3>
+                    <ul class="space-y-2 text-text-secondary">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            End-to-end encryption
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Regular security audits
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Multi-factor authentication
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Role-based access control
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-xl font-semibold text-text-primary mb-4">Compliance Standards</h3>
+                    <ul class="space-y-2 text-text-secondary">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            ISO 27001 certified
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            HIPAA compliant options
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            PCI DSS Level 1
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Regular penetration testing
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary mb-4">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-xl text-text-secondary">
+                    Get answers to common questions about pricing and implementation.
+                </p>
+            </div>
+
+            <div class="space-y-6">
+                <div class="card">
+                    <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ(1)">
+                        <h3 class="text-lg font-semibold text-text-primary">What's included in the free trial?</h3>
+                        <svg id="faq-icon-1" class="w-5 h-5 text-text-secondary transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-1" class="hidden mt-4 text-text-secondary">
+                        <p>Your 14-day free trial includes full access to all Professional plan features, unlimited SKUs for testing, sample data to explore, dedicated onboarding support, and no credit card required to start.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ(2)">
+                        <h3 class="text-lg font-semibold text-text-primary">Can I change plans at any time?</h3>
+                        <svg id="faq-icon-2" class="w-5 h-5 text-text-secondary transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-2" class="hidden mt-4 text-text-secondary">
+                        <p>Yes, you can upgrade or downgrade your plan at any time. Changes take effect immediately, and billing is prorated. You'll only pay for what you use, with no penalties for changing plans.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ(3)">
+                        <h3 class="text-lg font-semibold text-text-primary">What currencies do you support?</h3>
+                        <svg id="faq-icon-3" class="w-5 h-5 text-text-secondary transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-3" class="hidden mt-4 text-text-secondary">
+                        <p>We support USD, EUR, GBP, CAD, AUD, and 50+ other currencies for both billing and inventory tracking. Multi-currency inventory management is included in all plans.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ(4)">
+                        <h3 class="text-lg font-semibold text-text-primary">Is there a setup fee?</h3>
+                        <svg id="faq-icon-4" class="w-5 h-5 text-text-secondary transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-4" class="hidden mt-4 text-text-secondary">
+                        <p>No setup fees for any plan. We include onboarding support, data migration assistance, and training at no additional cost. You only pay the monthly subscription fee.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ(5)">
+                        <h3 class="text-lg font-semibold text-text-primary">How does Enterprise pricing work?</h3>
+                        <svg id="faq-icon-5" class="w-5 h-5 text-text-secondary transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div id="faq-content-5" class="hidden mt-4 text-text-secondary">
+                        <p>Enterprise pricing is customized based on your specific needs, including number of users, SKUs, integrations, and support requirements. Contact our sales team for a personalized quote and demo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-primary-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-4xl font-bold text-white mb-6">
+                Ready to See Your ROI in Action?
+            </h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                Start your free trial today and experience the difference intelligent inventory management can make for your business.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="interactive_product_demo.html" class="px-8 py-4 bg-white text-primary font-semibold rounded-lg hover:bg-primary-50 transition-smooth">
+                    Start Free Trial
+                </a>
+                <button onclick="openEnterpriseModal()" class="px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-primary transition-smooth">
+                    Schedule Enterprise Demo
+                </button>
+            </div>
+
+            <div class="mt-8 text-primary-100 text-sm">
+                No credit card required • 14-day free trial • Cancel anytime
+            </div>
+        </div>
+    </section>
+
+    <!-- Enterprise Modal -->
+    <div id="enterprise-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-surface rounded-2xl max-w-md w-full p-6">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-semibold text-text-primary">Enterprise Consultation</h3>
+                <button onclick="closeEnterpriseModal()" class="text-text-secondary hover:text-text-primary">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-text-primary mb-2">Full Name</label>
+                    <input type="text" class="input-field" placeholder="John Smith" required />
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-text-primary mb-2">Business Email</label>
+                    <input type="email" class="input-field" placeholder="john@company.com" required />
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-text-primary mb-2">Company Name</label>
+                    <input type="text" class="input-field" placeholder="Your Company" required />
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-text-primary mb-2">Company Size</label>
+                    <select class="input-field" required>
+                        <option value>Select size</option>
+                        <option value="500-1000">500-1,000 employees</option>
+                        <option value="1000-5000">1,000-5,000 employees</option>
+                        <option value="5000+">5,000+ employees</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-text-primary mb-2">Phone Number</label>
+                    <input type="tel" class="input-field" placeholder="+1 (555) 123-4567" />
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-text-primary mb-2">Preferred Meeting Time</label>
+                    <select class="input-field">
+                        <option value>Select preference</option>
+                        <option value="morning">Morning (9 AM - 12 PM)</option>
+                        <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
+                        <option value="evening">Evening (5 PM - 8 PM)</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn-primary w-full">
+                    Schedule Consultation
+                </button>
+            </form>
+            
+            <p class="text-sm text-text-secondary mt-4 text-center">
+                Our enterprise team will contact you within 24 hours to schedule your personalized demo.
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                        <span class="ml-3 text-xl font-bold">InventoryPro</span>
+                    </div>
+                    <p class="text-secondary-300 mb-4">
+                        Transform inventory chaos into competitive advantage with intelligent product management.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Product</h3>
+                    <ul class="space-y-2">
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Features</a></li>
+                        <li><a href="pricing_and_roi_calculator.html" class="text-secondary-300 hover:text-white transition-smooth">Pricing</a></li>
+                        <li><a href="solutions_by_industry.html" class="text-secondary-300 hover:text-white transition-smooth">Solutions</a></li>
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Integrations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Documentation</a></li>
+                        <li><a href="customer_success_hub.html" class="text-secondary-300 hover:text-white transition-smooth">Case Studies</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Blog</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Webinars</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">About</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Contact</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-secondary-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-secondary-400 text-sm">
+                    © 2025 InventoryPro. All Rights Reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // ROI Calculator
+        function calculateROI() {
+            const employees = parseInt(document.getElementById('employees').value);
+            const revenue = parseInt(document.getElementById('revenue').value);
+            const inventory = parseInt(document.getElementById('inventory').value);
+            const currency = document.getElementById('currency').value;
+            const industry = document.getElementById('industry').value;
+            
+            // Update currency symbol
+            const currencySymbols = {
+                'USD': '$',
+                'EUR': '€',
+                'GBP': '£',
+                'CAD': 'C$'
+            };
+            document.getElementById('currency-symbol').textContent = currencySymbols[currency];
+            
+            // Calculate savings based on business size and challenges
+            let baseSavings = Math.floor(inventory * 0.15); // 15% of inventory value
+            
+            // Adjust based on company size
+            if (employees > 300) baseSavings *= 1.5;
+            else if (employees > 150) baseSavings *= 1.2;
+            
+            // Adjust based on industry
+            const industryMultipliers = {
+                'manufacturing': 1.3,
+                'retail': 1.1,
+                'ecommerce': 1.2,
+                'healthcare': 1.4,
+                'food': 1.25,
+                'other': 1.0
+            };
+            baseSavings *= industryMultipliers[industry] || 1.0;
+            
+            // Add challenge-based savings
+            let challengeSavings = 0;
+            if (document.getElementById('stockouts').checked) challengeSavings += baseSavings * 0.4;
+            if (document.getElementById('excess').checked) challengeSavings += baseSavings * 0.35;
+            if (document.getElementById('manual').checked) challengeSavings += baseSavings * 0.25;
+            if (document.getElementById('forecasting').checked) challengeSavings += baseSavings * 0.3;
+            
+            const totalSavings = Math.floor(baseSavings + challengeSavings);
+            
+            // Calculate software cost based on company size
+            let softwareCost = 3600; // Starter plan
+            if (employees > 150) softwareCost = 36000; // Professional plan
+            if (employees > 500) softwareCost = 60000; // Enterprise estimate
+            
+            const implementationCost = Math.floor(softwareCost * 0.25);
+            const totalInvestment = softwareCost + implementationCost;
+            
+            // Calculate ROI
+            const netSavings = totalSavings - totalInvestment;
+            const roiPercentage = Math.floor((netSavings / totalInvestment) * 100);
+            const paybackMonths = Math.round((totalInvestment / (totalSavings / 12)) * 10) / 10;
+            
+            // Breakdown savings
+            const carryingCosts = Math.floor(totalSavings * 0.35);
+            const stockoutSavings = Math.floor(totalSavings * 0.42);
+            const laborSavings = Math.floor(totalSavings * 0.23);
+            
+            // Update UI
+            const formatCurrency = (amount) => {
+                return new Intl.NumberFormat('en-US', {
+                    style: 'currency',
+                    currency: currency,
+                    minimumFractionDigits: 0,
+                    maximumFractionDigits: 0
+                }).format(amount);
+            };
+            
+            document.getElementById('roi-percentage').textContent = roiPercentage + '%';
+            document.getElementById('annual-savings').textContent = formatCurrency(totalSavings);
+            document.getElementById('payback-period').textContent = paybackMonths;
+            document.getElementById('carrying-costs').textContent = formatCurrency(carryingCosts);
+            document.getElementById('stockout-savings').textContent = formatCurrency(stockoutSavings);
+            document.getElementById('labor-savings').textContent = formatCurrency(laborSavings);
+            document.getElementById('total-savings').textContent = formatCurrency(totalSavings);
+            document.getElementById('software-cost').textContent = formatCurrency(softwareCost);
+            document.getElementById('implementation-cost').textContent = formatCurrency(implementationCost);
+            document.getElementById('total-investment').textContent = formatCurrency(totalInvestment);
+        }
+
+        // FAQ Toggle
+        function toggleFAQ(index) {
+            const content = document.getElementById(`faq-content-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Enterprise Modal
+        function openEnterpriseModal() {
+            document.getElementById('enterprise-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeEnterpriseModal() {
+            document.getElementById('enterprise-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('enterprise-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeEnterpriseModal();
+            }
+        });
+
+        // Initialize calculator
+        document.addEventListener('DOMContentLoaded', function() {
+            calculateROI();
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuButton = event.target.closest('button');
+            
+            if (!menuButton && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.card, .btn-primary').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

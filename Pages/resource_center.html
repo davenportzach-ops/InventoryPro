@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resource Center - InventoryPro Knowledge Hub</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Access comprehensive inventory management resources, best practices, ROI calculators, and expert insights to optimize your operations." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Finventoryp9235back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Header Navigation -->
+    <header class="bg-surface border-b border-border sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <span class="text-xl font-bold text-text-primary">InventoryPro</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="solutions_by_industry.html" class="text-text-secondary hover:text-primary transition-smooth">Solutions</a>
+                        <a href="interactive_product_demo.html" class="text-text-secondary hover:text-primary transition-smooth">Product Demo</a>
+                        <a href="pricing_and_roi_calculator.html" class="text-text-secondary hover:text-primary transition-smooth">Pricing</a>
+                        <a href="customer_success_hub.html" class="text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                        <a href="resource_center.html" class="text-primary font-medium">Resources</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="interactive_product_demo.html" class="text-primary hover:text-primary-700 font-medium transition-smooth">Free Trial</a>
+                    <a href="interactive_product_demo.html" class="btn-primary">Get Demo</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary transition-smooth" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-surface border-t border-border">
+                    <a href="solutions_by_industry.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Solutions</a>
+                    <a href="interactive_product_demo.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Product Demo</a>
+                    <a href="pricing_and_roi_calculator.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Pricing</a>
+                    <a href="customer_success_hub.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                    <a href="resource_center.html" class="block px-3 py-2 text-primary font-medium">Resources</a>
+                    <div class="px-3 py-2 space-y-2">
+                        <a href="interactive_product_demo.html" class="block w-full text-center py-2 text-primary border border-primary rounded-lg hover:bg-primary-50 transition-smooth">Free Trial</a>
+                        <a href="interactive_product_demo.html" class="block w-full text-center btn-primary">Get Demo</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl lg:text-6xl font-bold text-text-primary mb-6 text-balance">
+                    Your <span class="text-primary">Knowledge Hub</span> for 
+                    <span class="text-accent">Inventory Excellence</span>
+                </h1>
+                
+                <p class="text-xl text-text-secondary mb-8 text-balance max-w-3xl mx-auto">
+                    Access expert insights, interactive tools, and proven strategies to transform your inventory management from reactive to predictive.
+                </p>
+
+                <!-- Search Bar -->
+                <div class="max-w-2xl mx-auto mb-8">
+                    <div class="relative">
+                        <input type="text" placeholder="Search guides, calculators, webinars..." class="input-field pl-12 pr-4 py-4 text-lg" id="resource-search" />
+                        <div class="absolute left-4 top-1/2 transform -translate-y-1/2">
+                            <svg class="w-6 h-6 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Access Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">150+</div>
+                        <div class="text-sm text-text-secondary">Expert Guides</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-accent">25+</div>
+                        <div class="text-sm text-text-secondary">Interactive Tools</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">50+</div>
+                        <div class="text-sm text-text-secondary">Video Tutorials</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-accent">Weekly</div>
+                        <div class="text-sm text-text-secondary">New Content</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resource Categories -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-4 gap-8">
+                <!-- Sidebar Filters -->
+                <div class="lg:col-span-1">
+                    <div class="card sticky top-24">
+                        <h3 class="text-lg font-semibold text-text-primary mb-6">Filter Resources</h3>
+                        
+                        <!-- Content Type Filter -->
+                        <div class="mb-6">
+                            <h4 class="font-medium text-text-primary mb-3">Content Type</h4>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" checked />
+                                    <span class="ml-2 text-sm text-text-secondary">All Resources</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Best Practice Guides</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">ROI Calculators</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Video Series</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Webinars</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Industry Filter -->
+                        <div class="mb-6">
+                            <h4 class="font-medium text-text-primary mb-3">Industry</h4>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">E-commerce</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Manufacturing</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Retail</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Healthcare</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Experience Level -->
+                        <div class="mb-6">
+                            <h4 class="font-medium text-text-primary mb-3">Experience Level</h4>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="radio" name="level" class="border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Beginner</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="level" class="border-border text-primary focus:ring-primary" checked />
+                                    <span class="ml-2 text-sm text-text-secondary">Intermediate</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="level" class="border-border text-primary focus:ring-primary" />
+                                    <span class="ml-2 text-sm text-text-secondary">Advanced</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button class="w-full btn-primary">Apply Filters</button>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="lg:col-span-3">
+                    <!-- Featured Resources -->
+                    <div class="mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="text-2xl font-bold text-text-primary">Featured Resources</h2>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm text-text-secondary">Sort by:</span>
+                                <select class="border border-border rounded-lg px-3 py-1 text-sm">
+                                    <option>Most Popular</option>
+                                    <option>Newest</option>
+                                    <option>Most Relevant</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <!-- Featured Resource 1 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer">
+                                <div class="relative mb-4">
+                                    <img src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Inventory Optimization Guide" class="w-full h-48 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                    <div class="absolute top-3 left-3 bg-accent text-white px-2 py-1 rounded text-xs font-medium">
+                                        Best Practice Guide
+                                    </div>
+                                    <div class="absolute top-3 right-3 bg-surface bg-opacity-90 px-2 py-1 rounded text-xs text-text-secondary">
+                                        15 min read
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-semibold text-text-primary mb-2 group-hover:text-primary transition-smooth">
+                                    Complete Guide to Inventory Optimization
+                                </h3>
+                                <p class="text-text-secondary text-sm mb-4">
+                                    Learn proven strategies to reduce carrying costs by 30% while maintaining optimal stock levels across all product categories.
+                                </p>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-6 h-6 bg-primary-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-3 h-3 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                            </svg>
+                                        </div>
+                                        <span class="text-xs text-text-secondary">Expert Verified</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-xs text-text-secondary">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/>
+                                            <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>2,847 views</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Featured Resource 2 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer">
+                                <div class="relative mb-4">
+                                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="ROI Calculator Tool" class="w-full h-48 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/27/21/42/stock-1863880_1280.jpg'; this.onerror=null;" />
+                                    <div class="absolute top-3 left-3 bg-primary text-white px-2 py-1 rounded text-xs font-medium">
+                                        Interactive Tool
+                                    </div>
+                                    <div class="absolute top-3 right-3 bg-surface bg-opacity-90 px-2 py-1 rounded text-xs text-text-secondary">
+                                        5 min tool
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-semibold text-text-primary mb-2 group-hover:text-primary transition-smooth">
+                                    Advanced ROI Calculator
+                                </h3>
+                                <p class="text-text-secondary text-sm mb-4">
+                                    Calculate your potential savings and ROI with our comprehensive inventory management assessment tool.
+                                </p>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-6 h-6 bg-accent-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <span class="text-xs text-text-secondary">Most Popular</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-xs text-text-secondary">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/>
+                                            <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>5,234 uses</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Inventory Intelligence Video Series -->
+                    <div class="mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="text-2xl font-bold text-text-primary">Inventory Intelligence Video Series</h2>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 font-medium transition-smooth">View All Episodes</a>
+                        </div>
+
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <!-- Video Episode 1 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer">
+                                <div class="relative mb-4">
+                                    <img src="https://images.pixabay.com/photo/2016/02/19/11/19/office-1209640_1280.jpg" alt="Predictive Analytics Episode" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div class="absolute inset-0 bg-black bg-opacity-40 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-smooth">
+                                        <svg class="w-12 h-12 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </div>
+                                    <div class="absolute bottom-2 right-2 bg-black bg-opacity-70 text-white px-2 py-1 rounded text-xs">
+                                        12:34
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold text-text-primary mb-2 group-hover:text-primary transition-smooth">
+                                    Episode 1: Predictive Analytics Fundamentals
+                                </h3>
+                                <p class="text-text-secondary text-sm mb-3">
+                                    Learn how AI-powered forecasting can prevent stockouts and reduce excess inventory.
+                                </p>
+                                <div class="flex items-center justify-between text-xs text-text-secondary">
+                                    <span>Oct 1, 2025</span>
+                                    <span>1,234 views</span>
+                                </div>
+                            </div>
+
+                            <!-- Video Episode 2 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer">
+                                <div class="relative mb-4">
+                                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Integration Strategies Episode" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div class="absolute inset-0 bg-black bg-opacity-40 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-smooth">
+                                        <svg class="w-12 h-12 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </div>
+                                    <div class="absolute bottom-2 right-2 bg-black bg-opacity-70 text-white px-2 py-1 rounded text-xs">
+                                        18:45
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold text-text-primary mb-2 group-hover:text-primary transition-smooth">
+                                    Episode 2: Seamless Integration Strategies
+                                </h3>
+                                <p class="text-text-secondary text-sm mb-3">
+                                    Master the art of connecting your inventory system with existing business tools.
+                                </p>
+                                <div class="flex items-center justify-between text-xs text-text-secondary">
+                                    <span>Sep 24, 2025</span>
+                                    <span>987 views</span>
+                                </div>
+                            </div>
+
+                            <!-- Video Episode 3 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer">
+                                <div class="relative mb-4">
+                                    <img src="https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Mobile Optimization Episode" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                    <div class="absolute inset-0 bg-black bg-opacity-40 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-smooth">
+                                        <svg class="w-12 h-12 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </div>
+                                    <div class="absolute bottom-2 right-2 bg-black bg-opacity-70 text-white px-2 py-1 rounded text-xs">
+                                        15:22
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold text-text-primary mb-2 group-hover:text-primary transition-smooth">
+                                    Episode 3: Mobile-First Warehouse Management
+                                </h3>
+                                <p class="text-text-secondary text-sm mb-3">
+                                    Optimize your warehouse operations with mobile-first inventory management.
+                                </p>
+                                <div class="flex items-center justify-between text-xs text-text-secondary">
+                                    <span>Sep 17, 2025</span>
+                                    <span>1,456 views</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Tools & Calculators -->
+                    <div class="mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="text-2xl font-bold text-text-primary">Interactive Tools & Calculators</h2>
+                            <a href="pricing_and_roi_calculator.html" class="text-primary hover:text-primary-700 font-medium transition-smooth">View All Tools</a>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <!-- Tool 1 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer" onclick="window.location.href='pricing_and_roi_calculator.html'">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-text-primary group-hover:text-primary transition-smooth">ROI Calculator</h3>
+                                        <p class="text-text-secondary text-sm">Calculate potential savings</p>
+                                    </div>
+                                </div>
+                                <div class="text-xs text-text-secondary">
+                                    <span class="bg-accent-50 text-accent px-2 py-1 rounded">Most Used</span>
+                                </div>
+                            </div>
+
+                            <!-- Tool 2 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-text-primary group-hover:text-primary transition-smooth">Inventory Health Assessment</h3>
+                                        <p class="text-text-secondary text-sm">Analyze current performance</p>
+                                    </div>
+                                </div>
+                                <div class="text-xs text-text-secondary">
+                                    <span class="bg-primary-50 text-primary px-2 py-1 rounded">New</span>
+                                </div>
+                            </div>
+
+                            <!-- Tool 3 -->
+                            <div class="card hover:shadow-elevated transition-smooth group cursor-pointer">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-text-primary group-hover:text-primary transition-smooth">Integration Compatibility Checker</h3>
+                                        <p class="text-text-secondary text-sm">Check system compatibility</p>
+                                    </div>
+                                </div>
+                                <div class="text-xs text-text-secondary">
+                                    <span class="bg-warning-50 text-warning px-2 py-1 rounded">Updated</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Community Knowledge Section -->
+                    <div class="mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="text-2xl font-bold text-text-primary">Community Knowledge</h2>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 font-medium transition-smooth">Join Discussion</a>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <!-- Community Post 1 -->
+                            <div class="card hover:shadow-elevated transition-smooth">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <span class="text-primary font-semibold text-sm">MJ</span>
+                                    </div>
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <h4 class="font-medium text-text-primary">Michael Johnson</h4>
+                                            <span class="text-xs text-text-secondary">Operations Manager</span>
+                                            <span class="text-xs text-text-secondary">•</span>
+                                            <span class="text-xs text-text-secondary">2 days ago</span>
+                                        </div>
+                                        <h3 class="font-semibold text-text-primary mb-2">
+                                            How we reduced stockouts by 85% in 6 months
+                                        </h3>
+                                        <p class="text-text-secondary text-sm mb-3">
+                                            Sharing our journey from reactive to predictive inventory management. Key insights and practical tips included...
+                                        </p>
+                                        <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                            <div class="flex items-center space-x-1">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                                                </svg>
+                                                <span>24 likes</span>
+                                            </div>
+                                            <div class="flex items-center space-x-1">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                                                </svg>
+                                                <span>12 replies</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Community Post 2 -->
+                            <div class="card hover:shadow-elevated transition-smooth">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-10 h-10 bg-accent-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <span class="text-accent font-semibold text-sm">SR</span>
+                                    </div>
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <h4 class="font-medium text-text-primary">Sarah Rodriguez</h4>
+                                            <span class="text-xs text-text-secondary">Supply Chain Analyst</span>
+                                            <span class="text-xs text-text-secondary">•</span>
+                                            <span class="text-xs text-text-secondary">1 week ago</span>
+                                        </div>
+                                        <h3 class="font-semibold text-text-primary mb-2">
+                                            Industry Benchmarking: E-commerce vs Retail
+                                        </h3>
+                                        <p class="text-text-secondary text-sm mb-3">
+                                            Compiled data from 200+ companies showing key performance differences between e-commerce and traditional retail...
+                                        </p>
+                                        <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                            <div class="flex items-center space-x-1">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                                                </svg>
+                                                <span>38 likes</span>
+                                            </div>
+                                            <div class="flex items-center space-x-1">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                                                </svg>
+                                                <span>18 replies</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Upcoming Webinars -->
+                    <div class="mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="text-2xl font-bold text-text-primary">Upcoming Webinars</h2>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 font-medium transition-smooth">View All Events</a>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Webinar 1 -->
+                            <div class="card hover:shadow-elevated transition-smooth">
+                                <div class="flex items-center space-x-6">
+                                    <div class="text-center flex-shrink-0">
+                                        <div class="text-2xl font-bold text-primary">15</div>
+                                        <div class="text-sm text-text-secondary">OCT</div>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-text-primary mb-2">
+                                            Advanced Forecasting Techniques for Q4 Planning
+                                        </h3>
+                                        <p class="text-text-secondary text-sm mb-2">
+                                            Join our experts as they share proven strategies for holiday season inventory planning and demand forecasting.
+                                        </p>
+                                        <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                            <span>2:00 PM EST</span>
+                                            <span>•</span>
+                                            <span>60 minutes</span>
+                                            <span>•</span>
+                                            <span>247 registered</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex-shrink-0">
+                                        <button class="btn-primary text-sm px-4 py-2">Register Now</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Webinar 2 -->
+                            <div class="card hover:shadow-elevated transition-smooth">
+                                <div class="flex items-center space-x-6">
+                                    <div class="text-center flex-shrink-0">
+                                        <div class="text-2xl font-bold text-accent">22</div>
+                                        <div class="text-sm text-text-secondary">OCT</div>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-text-primary mb-2">
+                                            Supply Chain Resilience: Lessons from 2025
+                                        </h3>
+                                        <p class="text-text-secondary text-sm mb-2">
+                                            Learn how leading companies built resilient supply chains and what you can implement in your organization.
+                                        </p>
+                                        <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                            <span>11:00 AM EST</span>
+                                            <span>•</span>
+                                            <span>45 minutes</span>
+                                            <span>•</span>
+                                            <span>189 registered</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex-shrink-0">
+                                        <button class="btn-primary text-sm px-4 py-2">Register Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-primary-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-4xl font-bold text-white mb-6">
+                Stay Ahead with Weekly Insights
+            </h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                Get the latest inventory optimization strategies, industry trends, and expert tips delivered to your inbox every Tuesday.
+            </p>
+            
+            <div class="max-w-md mx-auto">
+                <div class="flex space-x-3">
+                    <input type="email" placeholder="Enter your email address" class="flex-1 px-4 py-3 rounded-lg border-0 focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary" />
+                    <button class="px-6 py-3 bg-white text-primary font-semibold rounded-lg hover:bg-primary-50 transition-smooth">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+
+            <div class="mt-6 text-primary-100 text-sm">
+                Join 12,000+ inventory professionals • Unsubscribe anytime • No spam, ever
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                        <span class="ml-3 text-xl font-bold">InventoryPro</span>
+                    </div>
+                    <p class="text-secondary-300 mb-4">
+                        Transform inventory chaos into competitive advantage with intelligent product management.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Product</h3>
+                    <ul class="space-y-2">
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Features</a></li>
+                        <li><a href="pricing_and_roi_calculator.html" class="text-secondary-300 hover:text-white transition-smooth">Pricing</a></li>
+                        <li><a href="solutions_by_industry.html" class="text-secondary-300 hover:text-white transition-smooth">Solutions</a></li>
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Integrations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Documentation</a></li>
+                        <li><a href="customer_success_hub.html" class="text-secondary-300 hover:text-white transition-smooth">Case Studies</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Blog</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Webinars</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">About</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Contact</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-secondary-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-secondary-400 text-sm">
+                    © 2025 InventoryPro. All Rights Reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuButton = event.target.closest('button');
+            
+            if (!menuButton && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Search functionality
+        document.getElementById('resource-search').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            // In a real application, this would filter the resources
+            console.log('Searching for:', searchTerm);
+        });
+
+        // Filter functionality
+        document.querySelectorAll('input[type="checkbox"], input[type="radio"]').forEach(input => {
+            input.addEventListener('change', function() {
+                // In a real application, this would filter the resources
+                console.log('Filter changed:', this.name, this.checked || this.value);
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.card, .btn-primary').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Newsletter subscription
+        document.querySelector('button[type="button"]').addEventListener('click', function() {
+            const email = document.querySelector('input[type="email"]').value;
+            if (email) {
+                alert('Thank you for subscribing! You will receive our weekly insights at ' + email);
+                document.querySelector('input[type="email"]').value = '';
+            }
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

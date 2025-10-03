@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Product Demo - InventoryPro</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Experience InventoryPro's intelligent inventory management platform with our interactive demo. Test core features and see real-time analytics in action." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Finventoryp9235back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Header Navigation -->
+    <header class="bg-surface border-b border-border sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <span class="text-xl font-bold text-text-primary">InventoryPro</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="solutions_by_industry.html" class="text-text-secondary hover:text-primary transition-smooth">Solutions</a>
+                        <a href="interactive_product_demo.html" class="text-primary font-medium">Product Demo</a>
+                        <a href="pricing_and_roi_calculator.html" class="text-text-secondary hover:text-primary transition-smooth">Pricing</a>
+                        <a href="customer_success_hub.html" class="text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                        <a href="resource_center.html" class="text-text-secondary hover:text-primary transition-smooth">Resources</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="homepage.html" class="text-primary hover:text-primary-700 font-medium transition-smooth">← Back to Home</a>
+                    <button onclick="startFreeTrial()" class="btn-primary">Start Free Trial</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary transition-smooth" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-surface border-t border-border">
+                    <a href="solutions_by_industry.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Solutions</a>
+                    <a href="interactive_product_demo.html" class="block px-3 py-2 text-primary font-medium">Product Demo</a>
+                    <a href="pricing_and_roi_calculator.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Pricing</a>
+                    <a href="customer_success_hub.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Success Stories</a>
+                    <a href="resource_center.html" class="block px-3 py-2 text-text-secondary hover:text-primary transition-smooth">Resources</a>
+                    <div class="px-3 py-2 space-y-2">
+                        <a href="homepage.html" class="block w-full text-center py-2 text-primary border border-primary rounded-lg hover:bg-primary-50 transition-smooth">← Back to Home</a>
+                        <button onclick="startFreeTrial()" class="block w-full text-center btn-primary">Start Free Trial</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Demo Hero Section -->
+    <section class="bg-gradient-to-br from-primary-50 to-accent-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl lg:text-5xl font-bold text-text-primary mb-6">
+                    Experience InventoryPro 
+                    <span class="text-primary">Live Demo</span>
+                </h1>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    Explore our intelligent inventory management platform with real data and interactive features. See how we transform chaos into competitive advantage.
+                </p>
+                
+                <!-- Demo Progress Indicator -->
+                <div class="flex justify-center items-center space-x-4 mb-8">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center text-sm font-semibold">1</div>
+                        <span class="text-sm font-medium text-primary">Dashboard Overview</span>
+                    </div>
+                    <div class="w-8 h-px bg-border"></div>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-border text-text-secondary rounded-full flex items-center justify-center text-sm font-semibold">2</div>
+                        <span class="text-sm text-text-secondary">Analytics</span>
+                    </div>
+                    <div class="w-8 h-px bg-border"></div>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-border text-text-secondary rounded-full flex items-center justify-center text-sm font-semibold">3</div>
+                        <span class="text-sm text-text-secondary">Integrations</span>
+                    </div>
+                </div>
+
+                <!-- Demo Controls -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button onclick="startGuidedTour()" class="btn-primary">Start Guided Tour</button>
+                    <button onclick="exploreFreeform()" class="px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-smooth">Explore Freely</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Container -->
+    <section class="py-12 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Demo Navigation Tabs -->
+            <div class="flex flex-wrap justify-center mb-8 border-b border-border">
+                <button onclick="showDemoSection('dashboard')" id="tab-dashboard" class="demo-tab active px-6 py-3 font-medium text-primary border-b-2 border-primary">
+                    Dashboard Overview
+                </button>
+                <button onclick="showDemoSection('analytics')" id="tab-analytics" class="demo-tab px-6 py-3 font-medium text-text-secondary hover:text-primary transition-smooth">
+                    Predictive Analytics
+                </button>
+                <button onclick="showDemoSection('integrations')" id="tab-integrations" class="demo-tab px-6 py-3 font-medium text-text-secondary hover:text-primary transition-smooth">
+                    Integrations
+                </button>
+                <button onclick="showDemoSection('mobile')" id="tab-mobile" class="demo-tab px-6 py-3 font-medium text-text-secondary hover:text-primary transition-smooth">
+                    Mobile Experience
+                </button>
+            </div>
+
+            <!-- Dashboard Demo Section -->
+            <div id="demo-dashboard" class="demo-section">
+                <div class="grid lg:grid-cols-4 gap-6 mb-8">
+                    <!-- Key Metrics Cards -->
+                    <div class="card hover:shadow-elevated transition-smooth">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-text-secondary">Total Inventory Value</p>
+                                <p class="text-2xl font-bold text-text-primary" id="inventory-value">$847,392</p>
+                                <p class="text-sm text-accent">↗ 12.3% vs last month</p>
+                            </div>
+                            <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card hover:shadow-elevated transition-smooth">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-text-secondary">Low Stock Alerts</p>
+                                <p class="text-2xl font-bold text-warning" id="low-stock-count">23</p>
+                                <p class="text-sm text-text-secondary">Requires attention</p>
+                            </div>
+                            <div class="w-12 h-12 bg-warning-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card hover:shadow-elevated transition-smooth">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-text-secondary">Orders Today</p>
+                                <p class="text-2xl font-bold text-text-primary" id="orders-today">156</p>
+                                <p class="text-sm text-accent">↗ 8.7% vs yesterday</p>
+                            </div>
+                            <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card hover:shadow-elevated transition-smooth">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-text-secondary">Fulfillment Rate</p>
+                                <p class="text-2xl font-bold text-text-primary">98.4%</p>
+                                <p class="text-sm text-accent">↗ 2.1% improvement</p>
+                            </div>
+                            <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Real-time Inventory Table -->
+                <div class="card mb-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-xl font-semibold text-text-primary">Live Inventory Status</h3>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
+                            <span class="text-sm text-text-secondary">Real-time updates</span>
+                        </div>
+                    </div>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead>
+                                <tr class="border-b border-border">
+                                    <th class="text-left py-3 px-4 font-medium text-text-secondary">Product</th>
+                                    <th class="text-left py-3 px-4 font-medium text-text-secondary">SKU</th>
+                                    <th class="text-left py-3 px-4 font-medium text-text-secondary">Stock Level</th>
+                                    <th class="text-left py-3 px-4 font-medium text-text-secondary">Status</th>
+                                    <th class="text-left py-3 px-4 font-medium text-text-secondary">Predicted Reorder</th>
+                                </tr>
+                            </thead>
+                            <tbody id="inventory-table">
+                                <tr class="border-b border-border-light hover:bg-primary-50 transition-smooth">
+                                    <td class="py-3 px-4">
+                                        <div class="flex items-center space-x-3">
+                                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1999&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product" class="w-10 h-10 rounded-lg object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/90946/pexels-photo-90946.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                            <div>
+                                                <p class="font-medium text-text-primary">Wireless Headphones</p>
+                                                <p class="text-sm text-text-secondary">Electronics</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="py-3 px-4 font-mono text-sm">WH-2024-001</td>
+                                    <td class="py-3 px-4">
+                                        <div class="flex items-center space-x-2">
+                                            <span class="font-semibold">247</span>
+                                            <div class="w-16 h-2 bg-accent-100 rounded-full">
+                                                <div class="w-3/4 h-full bg-accent rounded-full"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="py-3 px-4">
+                                        <span class="px-2 py-1 bg-accent-100 text-accent text-xs font-medium rounded-full">In Stock</span>
+                                    </td>
+                                    <td class="py-3 px-4 text-sm text-text-secondary">Dec 15, 2025</td>
+                                </tr>
+                                <tr class="border-b border-border-light hover:bg-primary-50 transition-smooth">
+                                    <td class="py-3 px-4">
+                                        <div class="flex items-center space-x-3">
+                                            <img src="https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Product" class="w-10 h-10 rounded-lg object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1999&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                            <div>
+                                                <p class="font-medium text-text-primary">Smart Watch</p>
+                                                <p class="text-sm text-text-secondary">Wearables</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="py-3 px-4 font-mono text-sm">SW-2024-045</td>
+                                    <td class="py-3 px-4">
+                                        <div class="flex items-center space-x-2">
+                                            <span class="font-semibold text-warning">18</span>
+                                            <div class="w-16 h-2 bg-warning-100 rounded-full">
+                                                <div class="w-1/4 h-full bg-warning rounded-full"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="py-3 px-4">
+                                        <span class="px-2 py-1 bg-warning-100 text-warning text-xs font-medium rounded-full">Low Stock</span>
+                                    </td>
+                                    <td class="py-3 px-4 text-sm text-warning font-medium">Oct 8, 2025</td>
+                                </tr>
+                                <tr class="border-b border-border-light hover:bg-primary-50 transition-smooth">
+                                    <td class="py-3 px-4">
+                                        <div class="flex items-center space-x-3">
+                                            <img src="https://images.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg?q=80&w=1999&auto=format&fit=crop" alt="Product" class="w-10 h-10 rounded-lg object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                            <div>
+                                                <p class="font-medium text-text-primary">Bluetooth Speaker</p>
+                                                <p class="text-sm text-text-secondary">Audio</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="py-3 px-4 font-mono text-sm">BS-2024-089</td>
+                                    <td class="py-3 px-4">
+                                        <div class="flex items-center space-x-2">
+                                            <span class="font-semibold">156</span>
+                                            <div class="w-16 h-2 bg-accent-100 rounded-full">
+                                                <div class="w-2/3 h-full bg-accent rounded-full"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="py-3 px-4">
+                                        <span class="px-2 py-1 bg-accent-100 text-accent text-xs font-medium rounded-full">In Stock</span>
+                                    </td>
+                                    <td class="py-3 px-4 text-sm text-text-secondary">Nov 22, 2025</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="card hover:shadow-elevated transition-smooth cursor-pointer" onclick="simulateAction('reorder')">
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-semibold text-text-primary mb-2">Auto-Reorder</h3>
+                            <p class="text-sm text-text-secondary">Trigger automatic reorders for low stock items</p>
+                        </div>
+                    </div>
+
+                    <div class="card hover:shadow-elevated transition-smooth cursor-pointer" onclick="simulateAction('forecast')">
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-semibold text-text-primary mb-2">Demand Forecast</h3>
+                            <p class="text-sm text-text-secondary">View AI-powered demand predictions</p>
+                        </div>
+                    </div>
+
+                    <div class="card hover:shadow-elevated transition-smooth cursor-pointer" onclick="simulateAction('alert')">
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-warning-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-5 5v-5zM4.583 17.321C3.553 16.227 3 15.056 3 13.5c0-4.142 4.03-7.5 9-7.5s9 3.358 9 7.5c0 1.556-.553 2.727-1.583 3.821"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-semibold text-text-primary mb-2">Smart Alerts</h3>
+                            <p class="text-sm text-text-secondary">Configure intelligent notifications</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analytics Demo Section -->
+            <div id="demo-analytics" class="demo-section hidden">
+                <div class="grid lg:grid-cols-2 gap-8 mb-8">
+                    <!-- Predictive Analytics Chart -->
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-text-primary mb-6">Demand Forecasting</h3>
+                        <div class="h-64 bg-primary-50 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-full h-full" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Chart Background -->
+                                <rect width="400" height="200" fill="#EFF6FF"/>
+                                
+                                <!-- Grid Lines -->
+                                <g stroke="#E2E8F0" stroke-width="1" opacity="0.5">
+                                    <line x1="50" y1="20" x2="50" y2="180"/>
+                                    <line x1="50" y1="180" x2="380" y2="180"/>
+                                    <line x1="50" y1="140" x2="380" y2="140"/>
+                                    <line x1="50" y1="100" x2="380" y2="100"/>
+                                    <line x1="50" y1="60" x2="380" y2="60"/>
+                                </g>
+                                
+                                <!-- Historical Data Line -->
+                                <polyline points="50,160 100,140 150,120 200,100 250,90 300,85" fill="none" stroke="#2563EB" stroke-width="3"/>
+                                
+                                <!-- Predicted Data Line -->
+                                <polyline points="300,85 320,75 340,65 360,55 380,45" fill="none" stroke="#059669" stroke-width="3" stroke-dasharray="5,5"/>
+                                
+                                <!-- Data Points -->
+                                <circle cx="300" cy="85" r="4" fill="#2563EB"/>
+                                <circle cx="320" cy="75" r="4" fill="#059669"/>
+                                <circle cx="340" cy="65" r="4" fill="#059669"/>
+                                <circle cx="360" cy="55" r="4" fill="#059669"/>
+                                <circle cx="380" cy="45" r="4" fill="#059669"/>
+                                
+                                <!-- Labels -->
+                                <text x="200" y="195" text-anchor="middle" font-size="12" fill="#64748B">Time</text>
+                                <text x="25" y="100" text-anchor="middle" font-size="12" fill="#64748B" transform="rotate(-90 25 100)">Demand</text>
+                                
+                                <!-- Legend -->
+                                <g transform="translate(280, 30)">
+                                    <line x1="0" y1="0" x2="20" y2="0" stroke="#2563EB" stroke-width="3"/>
+                                    <text x="25" y="5" font-size="10" fill="#64748B">Historical</text>
+                                    <line x1="0" y1="15" x2="20" y2="15" stroke="#059669" stroke-width="3" stroke-dasharray="3,3"/>
+                                    <text x="25" y="20" font-size="10" fill="#64748B">Predicted</text>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-text-secondary">Accuracy: 94.2%</span>
+                            <span class="text-accent font-medium">↗ 23% demand increase predicted</span>
+                        </div>
+                    </div>
+
+                    <!-- Inventory Optimization -->
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-text-primary mb-6">Inventory Optimization</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between p-4 bg-accent-50 rounded-lg">
+                                <div>
+                                    <p class="font-medium text-text-primary">Overstock Reduction</p>
+                                    <p class="text-sm text-text-secondary">Potential savings identified</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-accent">$47K</p>
+                                    <p class="text-sm text-accent">32% reduction</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-4 bg-primary-50 rounded-lg">
+                                <div>
+                                    <p class="font-medium text-text-primary">Stockout Prevention</p>
+                                    <p class="text-sm text-text-secondary">Revenue protection</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-primary">$89K</p>
+                                    <p class="text-sm text-primary">Lost sales avoided</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-4 bg-warning-50 rounded-lg">
+                                <div>
+                                    <p class="font-medium text-text-primary">Carrying Cost Optimization</p>
+                                    <p class="text-sm text-text-secondary">Storage efficiency</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-warning">18%</p>
+                                    <p class="text-sm text-warning">Cost reduction</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Insights Panel -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-xl font-semibold text-text-primary">AI-Powered Insights</h3>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
+                            <span class="text-sm text-text-secondary">Live analysis</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3 p-4 bg-primary-50 rounded-lg">
+                                <div class="w-8 h-8 bg-primary-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-text-primary">Seasonal Trend Detected</p>
+                                    <p class="text-sm text-text-secondary">Holiday season approaching - increase wireless headphone stock by 40%</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-3 p-4 bg-warning-50 rounded-lg">
+                                <div class="w-8 h-8 bg-warning rounded-full flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-text-primary">Supplier Risk Alert</p>
+                                    <p class="text-sm text-text-secondary">Supplier delays detected for smart watches - consider alternative sources</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3 p-4 bg-accent-50 rounded-lg">
+                                <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-text-primary">Optimization Opportunity</p>
+                                    <p class="text-sm text-text-secondary">Bundle bluetooth speakers with headphones to increase average order value</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-3 p-4 bg-secondary-100 rounded-lg">
+                                <div class="w-8 h-8 bg-secondary-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-text-primary">Performance Insight</p>
+                                    <p class="text-sm text-text-secondary">Inventory turnover improved 23% this quarter vs same period last year</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Integrations Demo Section -->
+            <div id="demo-integrations" class="demo-section hidden">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl font-bold text-text-primary mb-4">Seamless Platform Integrations</h3>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Connect InventoryPro with your existing tools and platforms. Experience real-time data synchronization across your entire business ecosystem.
+                    </p>
+                </div>
+
+                <!-- Integration Categories -->
+                <div class="grid md:grid-cols-3 gap-8 mb-12">
+                    <div class="card text-center hover:shadow-elevated transition-smooth">
+                        <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-semibold text-text-primary mb-2">E-commerce Platforms</h4>
+                        <p class="text-text-secondary mb-4">Shopify, WooCommerce, Magento, BigCommerce</p>
+                        <div class="flex justify-center space-x-2">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div class="card text-center hover:shadow-elevated transition-smooth">
+                        <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-semibold text-text-primary mb-2">Accounting Software</h4>
+                        <p class="text-text-secondary mb-4">QuickBooks, Xero, NetSuite, Sage</p>
+                        <div class="flex justify-center space-x-2">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div class="card text-center hover:shadow-elevated transition-smooth">
+                        <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-semibold text-text-primary mb-2">Shipping & Logistics</h4>
+                        <p class="text-text-secondary mb-4">FedEx, UPS, DHL, ShipStation</p>
+                        <div class="flex justify-center space-x-2">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Integration Demo -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-6">
+                        <h4 class="text-xl font-semibold text-text-primary">Live Integration Status</h4>
+                        <button onclick="simulateSync()" class="px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary-700 transition-smooth">
+                            Sync All Platforms
+                        </button>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between p-4 border border-border rounded-lg">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Shopify" class="w-8 h-8 rounded object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div>
+                                        <p class="font-medium text-text-primary">Shopify Store</p>
+                                        <p class="text-sm text-text-secondary">Last sync: 2 minutes ago</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
+                                    <span class="text-sm text-accent font-medium">Connected</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between p-4 border border-border rounded-lg">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="QuickBooks" class="w-8 h-8 rounded object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                    <div>
+                                        <p class="font-medium text-text-primary">QuickBooks</p>
+                                        <p class="text-sm text-text-secondary">Last sync: 5 minutes ago</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
+                                    <span class="text-sm text-accent font-medium">Connected</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between p-4 border border-border rounded-lg">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.pixabay.com/photo/2016/12/27/13/10/logo-1933884_1280.png" alt="WooCommerce" class="w-8 h-8 rounded object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div>
+                                        <p class="font-medium text-text-primary">WooCommerce</p>
+                                        <p class="text-sm text-text-secondary">Last sync: 1 minute ago</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
+                                    <span class="text-sm text-accent font-medium">Connected</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="p-4 bg-accent-50 rounded-lg">
+                                <h5 class="font-semibold text-text-primary mb-2">Real-time Data Flow</h5>
+                                <div class="space-y-2 text-sm">
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-text-secondary">Orders synced today</span>
+                                        <span class="font-medium text-text-primary">1,247</span>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-text-secondary">Inventory updates</span>
+                                        <span class="font-medium text-text-primary">3,891</span>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-text-secondary">Financial records</span>
+                                        <span class="font-medium text-text-primary">456</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="p-4 bg-primary-50 rounded-lg">
+                                <h5 class="font-semibold text-text-primary mb-2">API Performance</h5>
+                                <div class="space-y-2 text-sm">
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-text-secondary">Response time</span>
+                                        <span class="font-medium text-accent">< 200ms</span>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-text-secondary">Success rate</span>
+                                        <span class="font-medium text-accent">99.8%</span>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-text-secondary">Uptime</span>
+                                        <span class="font-medium text-accent">99.9%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Demo Section -->
+            <div id="demo-mobile" class="demo-section hidden">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl font-bold text-text-primary mb-4">Mobile-First Warehouse Management</h3>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Manage inventory on-the-go with our progressive web app optimized for warehouse floors and mobile workflows.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <!-- Mobile Interface Preview -->
+                    <div class="relative">
+                        <div class="w-80 h-96 bg-surface border-8 border-secondary-800 rounded-3xl mx-auto shadow-elevated overflow-hidden">
+                            <!-- Mobile Header -->
+                            <div class="bg-primary text-white p-4 flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="4" y="4" width="24" height="24" rx="4" fill="white"/>
+                                        <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="#2563EB"/>
+                                    </svg>
+                                    <span class="font-semibold">InventoryPro</span>
+                                </div>
+                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-5 5v-5z"/>
+                                </svg>
+                            </div>
+
+                            <!-- Mobile Content -->
+                            <div class="p-4 space-y-4 bg-background h-full">
+                                <!-- Quick Stats -->
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div class="bg-surface p-3 rounded-lg shadow-subtle">
+                                        <p class="text-xs text-text-secondary">Low Stock</p>
+                                        <p class="text-lg font-bold text-warning">23</p>
+                                    </div>
+                                    <div class="bg-surface p-3 rounded-lg shadow-subtle">
+                                        <p class="text-xs text-text-secondary">Orders</p>
+                                        <p class="text-lg font-bold text-accent">156</p>
+                                    </div>
+                                </div>
+
+                                <!-- Barcode Scanner -->
+                                <div class="bg-surface p-4 rounded-lg shadow-subtle">
+                                    <div class="flex items-center justify-between mb-3">
+                                        <h4 class="font-semibold text-text-primary">Quick Scan</h4>
+                                        <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+                                        </svg>
+                                    </div>
+                                    <div class="h-16 bg-primary-50 rounded border-2 border-dashed border-primary-200 flex items-center justify-center">
+                                        <span class="text-sm text-primary">Tap to scan barcode</span>
+                                    </div>
+                                </div>
+
+                                <!-- Recent Activity -->
+                                <div class="bg-surface p-4 rounded-lg shadow-subtle">
+                                    <h4 class="font-semibold text-text-primary mb-3">Recent Activity</h4>
+                                    <div class="space-y-2">
+                                        <div class="flex items-center space-x-2 text-sm">
+                                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                            <span class="text-text-secondary">Headphones restocked</span>
+                                        </div>
+                                        <div class="flex items-center space-x-2 text-sm">
+                                            <div class="w-2 h-2 bg-warning rounded-full"></div>
+                                            <span class="text-text-secondary">Smart watch low stock</span>
+                                        </div>
+                                        <div class="flex items-center space-x-2 text-sm">
+                                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                                            <span class="text-text-secondary">Order #1247 shipped</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Features -->
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-text-primary mb-2">Barcode Scanning</h4>
+                                <p class="text-text-secondary">Instant product lookup and inventory updates with camera-based barcode scanning.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-text-primary mb-2">Offline Capability</h4>
+                                <p class="text-text-secondary">Continue working even without internet connection. Data syncs automatically when back online.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-warning-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-5 5v-5zM4.583 17.321C3.553 16.227 3 15.056 3 13.5c0-4.142 4.03-7.5 9-7.5s9 3.358 9 7.5c0 1.556-.553 2.727-1.583 3.821"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-text-primary mb-2">Push Notifications</h4>
+                                <p class="text-text-secondary">Instant alerts for low stock, new orders, and critical inventory events.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-text-primary mb-2">Location Tracking</h4>
+                                <p class="text-text-secondary">Track inventory movements across multiple warehouse locations and zones.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trial Signup CTA -->
+    <section class="py-20 bg-gradient-to-r from-primary to-primary-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-4xl font-bold text-white mb-6">
+                Ready to Experience the Full Platform?
+            </h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                Start your 14-day free trial and see how InventoryPro can transform your inventory management in minutes, not months.
+            </p>
+            
+            <!-- Trial Signup Form -->
+            <div class="bg-white rounded-2xl p-8 max-w-md mx-auto shadow-elevated">
+                <h3 class="text-xl font-semibold text-text-primary mb-6">Start Your Free Trial</h3>
+                <form id="trial-form" class="space-y-4">
+                    <div>
+                        <input type="text" placeholder="Full Name" class="input-field" required />
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Business Email" class="input-field" required />
+                    </div>
+                    <div>
+                        <input type="text" placeholder="Company Name" class="input-field" required />
+                    </div>
+                    <div>
+                        <select class="input-field" required>
+                            <option value>Company Size</option>
+                            <option value="1-10">1-10 employees</option>
+                            <option value="11-50">11-50 employees</option>
+                            <option value="51-200">51-200 employees</option>
+                            <option value="201-500">201-500 employees</option>
+                            <option value="500+">500+ employees</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full btn-primary">
+                        Start Free Trial
+                    </button>
+                </form>
+                <p class="text-sm text-text-secondary mt-4">
+                    No credit card required • 14-day free trial • Cancel anytime
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="24" height="24" rx="4" fill="currentColor"/>
+                            <path d="M12 10h8v2h-8v-2zm0 4h8v2h-8v-2zm0 4h6v2h-6v-2z" fill="white"/>
+                            <circle cx="9" cy="11" r="1" fill="white"/>
+                            <circle cx="9" cy="15" r="1" fill="white"/>
+                            <circle cx="9" cy="19" r="1" fill="white"/>
+                        </svg>
+                        <span class="ml-3 text-xl font-bold">InventoryPro</span>
+                    </div>
+                    <p class="text-secondary-300 mb-4">
+                        Transform inventory chaos into competitive advantage with intelligent product management.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Product</h3>
+                    <ul class="space-y-2">
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Features</a></li>
+                        <li><a href="pricing_and_roi_calculator.html" class="text-secondary-300 hover:text-white transition-smooth">Pricing</a></li>
+                        <li><a href="solutions_by_industry.html" class="text-secondary-300 hover:text-white transition-smooth">Solutions</a></li>
+                        <li><a href="interactive_product_demo.html" class="text-secondary-300 hover:text-white transition-smooth">Integrations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Documentation</a></li>
+                        <li><a href="customer_success_hub.html" class="text-secondary-300 hover:text-white transition-smooth">Case Studies</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Blog</a></li>
+                        <li><a href="resource_center.html" class="text-secondary-300 hover:text-white transition-smooth">Webinars</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">About</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Contact</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-smooth">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-secondary-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-secondary-400 text-sm">
+                    © 2025 InventoryPro. All Rights Reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-secondary-400 hover:text-white text-sm transition-smooth">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Demo section switching
+        function showDemoSection(section) {
+            // Hide all demo sections
+            document.querySelectorAll('.demo-section').forEach(el => {
+                el.classList.add('hidden');
+            });
+            
+            // Remove active class from all tabs
+            document.querySelectorAll('.demo-tab').forEach(el => {
+                el.classList.remove('active', 'text-primary', 'border-primary');
+                el.classList.add('text-text-secondary');
+            });
+            
+            // Show selected section
+            document.getElementById(`demo-${section}`).classList.remove('hidden');
+            
+            // Activate selected tab
+            const activeTab = document.getElementById(`tab-${section}`);
+            activeTab.classList.add('active', 'text-primary', 'border-b-2', 'border-primary');
+            activeTab.classList.remove('text-text-secondary');
+        }
+
+        // Guided tour functionality
+        function startGuidedTour() {
+            alert('Guided tour starting! This would normally launch an interactive walkthrough of the platform features.');
+            showDemoSection('dashboard');
+        }
+
+        // Free exploration
+        function exploreFreeform() {
+            alert('Free exploration mode activated! You can now navigate through all demo sections freely.');
+            showDemoSection('dashboard');
+        }
+
+        // Simulate actions
+        function simulateAction(action) {
+            const messages = {
+                'reorder': 'Auto-reorder triggered for 3 low-stock items. Purchase orders have been generated.',
+                'forecast': 'Demand forecast updated. Showing 30-day predictions with 94.2% accuracy.',
+                'alert': 'Smart alerts configured. You will receive notifications for critical inventory events.'
+            };
+            
+            alert(messages[action] || 'Action completed successfully!');
+        }
+
+        // Simulate sync
+        function simulateSync() {
+            const button = event.target;
+            button.textContent = 'Syncing...';
+            button.disabled = true;
+            
+            setTimeout(() => {
+                button.textContent = 'Sync Complete ✓';
+                button.classList.add('bg-accent');
+                
+                setTimeout(() => {
+                    button.textContent = 'Sync All Platforms';
+                    button.classList.remove('bg-accent');
+                    button.disabled = false;
+                }, 2000);
+            }, 1500);
+        }
+
+        // Start free trial
+        function startFreeTrial() {
+            document.querySelector('#trial-form').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Form submission
+        document.getElementById('trial-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for starting your free trial! Check your email for setup instructions.');
+        });
+
+        // Real-time data simulation
+        function updateRealTimeData() {
+            // Simulate inventory value changes
+            const inventoryValue = document.getElementById('inventory-value');
+            if (inventoryValue) {
+                const currentValue = parseInt(inventoryValue.textContent.replace(/[$,]/g, ''));
+                const newValue = currentValue + Math.floor(Math.random() * 1000) - 500;
+                inventoryValue.textContent = `$${newValue.toLocaleString()}`;
+            }
+
+            // Simulate low stock count changes
+            const lowStockCount = document.getElementById('low-stock-count');
+            if (lowStockCount) {
+                const currentCount = parseInt(lowStockCount.textContent);
+                const change = Math.floor(Math.random() * 3) - 1; // -1, 0, or 1
+                const newCount = Math.max(0, currentCount + change);
+                lowStockCount.textContent = newCount;
+            }
+
+            // Simulate orders today changes
+            const ordersToday = document.getElementById('orders-today');
+            if (ordersToday) {
+                const currentOrders = parseInt(ordersToday.textContent);
+                const newOrders = currentOrders + Math.floor(Math.random() * 5);
+                ordersToday.textContent = newOrders;
+            }
+        }
+
+        // Update real-time data every 5 seconds
+        setInterval(updateRealTimeData, 5000);
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuButton = event.target.closest('button');
+            
+            if (!menuButton && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.card, .btn-primary').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Initialize demo
+        document.addEventListener('DOMContentLoaded', function() {
+            showDemoSection('dashboard');
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
